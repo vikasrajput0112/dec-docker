@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docker Basics | Learning Docker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">🐳 Docker Learner</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="docker-basics.html">Docker Basics</a></li>
+        <li><a href="commands.html">Commands</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h1>Docker Basics</h1>
+      <p><b>Docker</b> is a platform that lets you package an application and everything it needs (code, libraries, settings) into a small, portable unit called a <b>container</b>. A container runs the same way on any machine.</p>
+    </section>
+
+    <section class="grid">
+      <div class="item">
+        <h3>🖼️ Image</h3>
+        <p>A read-only template that contains your app and its dependencies. Think of it as a blueprint.</p>
+      </div>
+      <div class="item">
+        <h3>📦 Container</h3>
+        <p>A running instance of an image. You can start, stop and delete containers easily.</p>
+      </div>
+      <div class="item">
+        <h3>📄 Dockerfile</h3>
+        <p>A text file with step-by-step instructions to build an image.</p>
+      </div>
+      <div class="item">
+        <h3>💾 Volume</h3>
+        <p>Storage that keeps your data safe even after a container is removed.</p>
+      </div>
+      <div class="item">
+        <h3>🌐 Docker Hub</h3>
+        <p>An online registry where you can find and share images.</p>
+      </div>
+      <div class="item">
+        <h3>🧩 Docker Compose</h3>
+        <p>A tool to define and run multi-container applications using one YAML file.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Why use Docker?</h2>
+      <ul class="list">
+        <li>Works the same everywhere: "it works on my machine" is solved</li>
+        <li>Lightweight and fast compared to virtual machines</li>
+        <li>Easy to share and deploy applications</li>
+        <li>Keeps projects isolated from each other</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>A Simple Dockerfile</h2>
+      <pre>FROM nginx:alpine
+COPY . /usr/share/nginx/html
+EXPOSE 80</pre>
+      <p>This Dockerfile serves a static website (like this one!) using the Nginx web server.</p>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Docker Learner &middot; Built while learning Docker</footer>
+</body>
+</html>
