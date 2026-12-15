@@ -3,55 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Learning Docker</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(135deg, #f0f7ff 0%, #e6f0fa 50%, #fdf6ff 100%);
-      color: #2c3e50;
-      padding: 20px;
-    }
-
-    .card {
-      background: #ffffff;
-      max-width: 600px;
-      width: 100%;
-      padding: 48px 40px;
-      border-radius: 20px;
-      box-shadow: 0 10px 40px rgba(36, 150, 237, 0.15);
-      text-align: center;
-      border-top: 6px solid #2496ed;
-    }
-
-    .logo { font-size: 64px; margin-bottom: 16px; }
-
-    h1 { font-size: 2rem; color: #1a5fa0; margin-bottom: 20px; }
-
-    .highlight {
-      font-size: 1.5rem;
-      font-weight: bold;
-      color: #2496ed;
-      background: #eaf5ff;
-      padding: 16px 24px;
-      border-radius: 12px;
-      display: inline-block;
-    }
-
-    p.sub { margin-top: 24px; color: #6b7c8d; font-size: 1rem; }
-  </style>
+  <title>Home | Learning Docker</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="card">
-    <div class="logo">🐳</div>
-    <h1>Welcome to My Page</h1>
-    <p class="highlight"><b>I am learning Docker</b></p>
-    <p class="sub">One container at a time!</p>
-  </div>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">🐳 Docker Learner</a>
+      <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="docker-basics.html">Docker Basics</a></li>
+        <li><a href="commands.html">Commands</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="card hero">
+      <div class="logo">🐳</div>
+      <h1>Welcome to My Page</h1>
+      <p class="highlight"><b>I am learning Docker</b></p>
+      <p class="sub">One container at a time!</p>
+      <a class="button" href="docker-basics.html">Start with the Basics</a>
+    </section>
+
+    <section class="grid">
+      <div class="item">
+        <h3>📘 Docker Basics</h3>
+        <p>Understand what Docker is and why developers love it.</p>
+      </div>
+      <div class="item">
+        <h3>⌨️ Commands</h3>
+        <p>A handy cheat sheet of the most-used Docker commands.</p>
+      </div>
+      <div class="item">
+        <h3>👋 About Me</h3>
+        <p>My learning journey and goals with Docker.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Docker Learner &middot; Built while learning Docker</footer>
 </body>
 </html>
