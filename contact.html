@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Learning Docker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">🐳 Docker Learner</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="docker-basics.html">Docker Basics</a></li>
+        <li><a href="commands.html">Commands</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h1>Contact Me</h1>
+      <p>Have a tip, a resource or a question about Docker? I would love to hear from you!</p>
+    </section>
+
+    <section class="card">
+      <h2>Send a Message</h2>
+      <form onsubmit="event.preventDefault(); alert('Thanks! This demo form does not send data yet.');">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="button">Send Message</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Find Me Online</h2>
+      <ul class="list">
+        <li>GitHub: <code>github.com/your-username</code></li>
+        <li>Email: <code>you@example.com</code></li>
+      </ul>
+      <p class="sub">Replace these with your real details.</p>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Docker Learner &middot; Built while learning Docker</footer>
+</body>
+</html>
