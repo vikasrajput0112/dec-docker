@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commands | Learning Docker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">🐳 Docker Learner</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="docker-basics.html">Docker Basics</a></li>
+        <li><a class="active" href="commands.html">Commands</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h1>Docker Commands Cheat Sheet</h1>
+      <p>The commands I use most while learning Docker.</p>
+    </section>
+
+    <section class="card">
+      <h2>Images</h2>
+      <table>
+        <tr><th>Command</th><th>What it does</th></tr>
+        <tr><td><code>docker pull nginx</code></td><td>Download an image from Docker Hub</td></tr>
+        <tr><td><code>docker images</code></td><td>List images on your machine</td></tr>
+        <tr><td><code>docker build -t myapp .</code></td><td>Build an image from a Dockerfile</td></tr>
+        <tr><td><code>docker rmi myapp</code></td><td>Remove an image</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Containers</h2>
+      <table>
+        <tr><th>Command</th><th>What it does</th></tr>
+        <tr><td><code>docker run -d -p 8080:80 nginx</code></td><td>Run a container in the background and map a port</td></tr>
+        <tr><td><code>docker ps</code></td><td>List running containers</td></tr>
+        <tr><td><code>docker ps -a</code></td><td>List all containers, including stopped ones</td></tr>
+        <tr><td><code>docker stop &lt;id&gt;</code></td><td>Stop a running container</td></tr>
+        <tr><td><code>docker rm &lt;id&gt;</code></td><td>Remove a container</td></tr>
+        <tr><td><code>docker logs &lt;id&gt;</code></td><td>View container logs</td></tr>
+        <tr><td><code>docker exec -it &lt;id&gt; sh</code></td><td>Open a shell inside a running container</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Docker Compose</h2>
+      <table>
+        <tr><th>Command</th><th>What it does</th></tr>
+        <tr><td><code>docker compose up -d</code></td><td>Start all services in the background</td></tr>
+        <tr><td><code>docker compose down</code></td><td>Stop and remove services</td></tr>
+        <tr><td><code>docker compose logs</code></td><td>View logs of all services</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Docker Learner &middot; Built while learning Docker</footer>
+</body>
+</html>
