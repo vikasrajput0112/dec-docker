@@ -1,13 +1,10 @@
-# 1. Base image: start from nginx (a web server)
+# Use a small Nginx web server image
 FROM nginx:alpine
 
-# 2. Copy your file from your computer into the image
-COPY index.html /usr/share/nginx/html/index.html
+# Copy the website files into Nginx's web folder
+COPY index.html about.html docker-basics.html commands.html contact.html style.css /usr/share/nginx/html/
 
-# 3. Document which port the app uses inside the container
+# Nginx listens on port 80 inside the container
 EXPOSE 80
 
-# 4. Command that runs when the container starts (nginx already has this, but this is how it looks)
-CMD ["nginx", "-g", "daemon off;"]
-root@worker-1:~#
-
+# Nginx starts automatically from the base image
